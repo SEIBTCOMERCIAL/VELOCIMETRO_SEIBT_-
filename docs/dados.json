@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-02T08:30:11-03:00",
-  "data_corte": "2026-12-01",
+  "atualizado_em": "2026-12-03T08:30:11-03:00",
+  "data_corte": "2026-12-02",
   "fuso_horario": "America/Sao_Paulo",
-  "pedidos_mes": 19965.48,
-  "faturamento_mes": 203733.44,
-  "pedidos_trimestre": 6575618.25,
-  "faturamento_trimestre": 4182452.11
+  "pedidos_mes": 165642.48,
+  "faturamento_mes": 1022783.81,
+  "pedidos_trimestre": 6741295.25,
+  "faturamento_trimestre": 5001502.48
 }
