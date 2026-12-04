@@ -1,3 +1,5 @@
+> **04/12/2026:** atualizacao pelo Oracle DESATIVADA. O `docs/dados.json` vem somente da planilha conferida. Nao agende o `atualizar.bat`; as instrucoes abaixo sobre ele nao valem.
+
 # Painel Comercial SEIBT
 
 Painel de pedidos e faturamento que a diretoria e os gestores abrem pelo

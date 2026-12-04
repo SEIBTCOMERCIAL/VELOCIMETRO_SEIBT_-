@@ -18,6 +18,9 @@ passo esta no LEIA-ME.md).
 =============================================================================
 """
 
+import sys
+sys.exit("DESATIVADO em 04/12/2026: o painel usa somente a planilha conferida. Nada foi consultado nem enviado.")
+
 import configparser
 import json
 import os
